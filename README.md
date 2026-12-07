@@ -1,2 +1,7 @@
-# my-first-project_12_260401076
-my first github repository
+# My First Project
+## About
+This is my first GitHub repository created in ICT Lab.
+## Student Info
+- Name: Muhammad ismail
+- Program: BSIT
+- Date: October, 2025
